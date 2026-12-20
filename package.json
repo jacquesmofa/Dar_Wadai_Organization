@@ -1,0 +1,36 @@
+{
+  "name": "dar-wadai-organization",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr --emptyOutDir && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit -p tsconfig.app.json",
+    "translate": "node scripts/translate-sync.mjs",
+    "translate:check": "node scripts/translate-sync.mjs --check",
+    "build:editor": "VITE_EDITOR=1 vite build --outDir dist-editor --emptyOutDir",
+    "deploy:editor": "wrangler deploy -c wrangler.editor.jsonc"
+  },
+  "dependencies": {
+    "@fontsource/el-messiri": "^5.3.1",
+    "@fontsource/readex-pro": "^5.3.1",
+    "@fontsource/vazirmatn": "^5.3.1",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2",
+    "react-router-dom": "^7.6.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^6.0.1",
+    "jiti": "^2.6.1",
+    "postcss": "^8.5.6",
+    "source-map": "^0.7.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.8.3",
+    "vite": "^8.0.1"
+  }
+}

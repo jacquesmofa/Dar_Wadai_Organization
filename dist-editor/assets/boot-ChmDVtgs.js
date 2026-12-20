@@ -1,0 +1,1 @@
+import{y as e}from"./index-BOB25jri.js";import{c as t,f as n,o as r,p as i,t as a}from"./store-CsL87xPA.js";async function o(o){try{i.me=await r()}catch{return}e.active=!0;try{await n([a,t(`en`),...o===`en`?[]:[t(o)]])}catch{}}export{o as bootEditor};

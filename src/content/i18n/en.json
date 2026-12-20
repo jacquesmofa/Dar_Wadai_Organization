@@ -1,0 +1,342 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "programs": "Programs",
+    "involved": "Get involved",
+    "donate": "Donate",
+    "gallery": "Gallery",
+    "news": "News",
+    "contact": "Contact"
+  },
+  "ui": {
+    "language": "Language",
+    "chooseLanguage": "Choose your language",
+    "close": "Close",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "learnMore": "Learn more",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message has been sent. We will reply as soon as possible.",
+    "error": "Sorry, the message could not be sent. Please call or email us instead.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "followUs": "Follow us",
+    "allPrograms": "All programs",
+    "openMap": "Open in Google Maps",
+    "back": "Back",
+    "prev": "Previous",
+    "next": "Next",
+    "photos": "photos",
+    "callUs": "Call us",
+    "writeUs": "Write to us",
+    "visitUs": "Visit us",
+    "optional": "optional",
+    "otherPrograms": "Other programs",
+    "contactProgram": "Interested in this program? Talk to our team.",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "madeWith": "Made with care for newcomers in Canada."
+  },
+  "home": {
+    "title": "Dar Wadai Organization: a home of welcome for refugees in Canada",
+    "kicker": "Refugees & asylum seekers · Scarborough, Ontario",
+    "h1a": "A house of welcome",
+    "h1b": "for those who arrive with nothing but hope.",
+    "lead": "Dar Wadai Organization stands beside newly arrived refugees and asylum seekers: a roof over their heads, food, clean water, clothing and a patient introduction to life in Canada, given with respect and dignity, whatever their race, ethnicity or creed.",
+    "ctaPrograms": "Discover our programs",
+    "ctaInvolved": "Stand with us",
+    "ring": "DAR WADAI ORGANIZATION · WELCOME · BIENVENUE · AHLAN WA SAHLAN · DAR WADAI ·",
+    "chipOrigin": "Every origin",
+    "chipOriginText": "Every race, ethnicity and creed",
+    "chipLangs": "Three languages",
+    "chipLangsText": "English · Français · العربية",
+    "welcomeKicker": "Welcome to Dar Wadai",
+    "welcomeTitle": "The first days in a new country should never be faced alone.",
+    "welcomeText": "Dar Wadai Organization (DWO) advocates for and supports newly arrived refugees and asylum seekers by providing the necessities of life, such as accommodation, food, clean water, clothing, and orientation to life in Canada, with respect and dignity. We welcome refugees regardless of race, ethnicity, or creed.",
+    "welcomeText2": "Behind every arrival is a person who has already shown extraordinary courage. Our role is to make sure that courage meets a warm welcome: someone who listens, who explains, who opens a door, and who stays until a new life can stand on its own.",
+    "visionTitle": "Our vision",
+    "vision": "A better life for refugees and asylum seekers, leading self-sufficient and dignified lives in an inclusive society.",
+    "missionTitle": "Our mission",
+    "mission": "To improve the quality of life of refugees and asylum seekers through programs and services that promote their social and economic inclusion, so that they become full members of Canadian society and live with dignity.",
+    "needsKicker": "What we provide",
+    "needsTitle": "The necessities of life, given with dignity",
+    "needsLead": "Before anyone can rebuild, the basics must be secure. These are the first things Dar Wadai helps newcomers find.",
+    "needs": {
+      "shelter": {
+        "t": "A place to stay",
+        "d": "Help finding accommodation, so that the first night in Canada, and the nights after it, are spent safely under a roof."
+      },
+      "food": {
+        "t": "Food",
+        "d": "Nourishing food for individuals and families while they settle and find their footing."
+      },
+      "water": {
+        "t": "Clean water",
+        "d": "The simplest need of all, and one no one should ever have to worry about."
+      },
+      "clothing": {
+        "t": "Clothing",
+        "d": "Clothes for every season, including the warm layers a Canadian winter demands."
+      },
+      "orientation": {
+        "t": "Orientation to life in Canada",
+        "d": "Patient guidance through a new country: how things work, where to go, who to ask, and what comes next."
+      }
+    },
+    "programsKicker": "Our programs",
+    "programsTitle": "Three paths, one promise",
+    "programsLead": "From the first night in Canada to friendship in later life, each program answers a real need with care.",
+    "emblemKicker": "Our emblem",
+    "emblemTitle": "An open book beneath an open sky",
+    "emblemText": "Our emblem brings together an open book resting on its stand, green hills and a wide blue sky, framed by our name in English and in Arabic. It speaks of learning, of growth and of the open horizon that every newcomer deserves.",
+    "valuesKicker": "What guides us",
+    "valuesTitle": "Equity, dignity and respect in everything we do",
+    "valuesCta": "Read all our values",
+    "joinKicker": "Join hands",
+    "joinTitle": "Join hands in making a difference",
+    "joinText": "We invite you to join us on this incredible journey of transformation. Every contribution, whether big or small, brings us closer to realizing our vision of a brighter future for all. Together, we can create a world where compassion, equity, and empowerment prevail.",
+    "joinMember": "Become a member",
+    "joinVolunteer": "Volunteer with us",
+    "journeyKicker": "Our journey",
+    "journeyTitle": "Driving change, creating impact",
+    "journeyText": "Since its inception, Dar Wadai has been steadfast in its mission to uplift communities and empower individuals. We measure our success not just in numbers, but in the transformed lives and thriving communities we witness every day. Our commitment to sustainable development has led to tangible outcomes that reflect our dedication and the support of our incredible partners, volunteers, and donors.",
+    "visitKicker": "Come and see us",
+    "visitTitle": "Our door in Scarborough is open",
+    "visitText": "Whether you have just arrived, want to help, or simply have a question, we would be glad to hear from you.",
+    "slides": {
+      "family": "A mother and her children in colourful traditional dress",
+      "embrace": "A family sharing a warm embrace",
+      "father": "A father holding his son close",
+      "children": "Smiling children, one wearing a bright headscarf",
+      "elder": "An elder in a traditional cap, smiling"
+    }
+  },
+  "about": {
+    "title": "About us",
+    "lead": "A community organization in Scarborough, Ontario, walking beside refugees and asylum seekers from their first day in Canada.",
+    "storyKicker": "Our story",
+    "storyTitle": "Born from a simple conviction: no one should arrive alone",
+    "story": "Dar Wadai Organization (DWO) advocates for and assists refugees and asylum seekers by providing them with the necessities of life, such as shelter, food, clean water, and clothing, and by showing them life in Canada with respect and dignity. We welcome refugees regardless of race, ethnicity, or creed.",
+    "story2": "Our name carries the memory of Dar Wadai, a historic land of eastern Chad whose people have long known both hardship and hospitality. In Canada, we carry that hospitality forward: we open our door to anyone who needs it, from anywhere in the world.",
+    "purposeTitle": "Our purpose",
+    "purpose": "Dar Wadai Organization (DWO) advocates for and supports newly arrived refugees and asylum seekers by providing the necessities of life, such as accommodation, food, clean water, clothing, and orientation to life in Canada, with respect and dignity. We welcome refugees regardless of race, ethnicity, or creed.",
+    "visionTitle": "Our vision",
+    "missionTitle": "Our mission",
+    "valuesKicker": "Our values",
+    "valuesTitle": "The values we live by",
+    "valuesLead": "These are not words on a wall. They shape how we greet each person who walks through our door, how we work together, and how we speak about the people we serve.",
+    "values": [
+      {
+        "t": "Equity",
+        "d": "We are committed to fair treatment and to the elimination of discrimination in all its forms, at all levels of the organization and in all our programs."
+      },
+      {
+        "t": "Diversity",
+        "d": "A commitment to diversity among all staff, volunteers and the public, including full participation in programs, policy development and decision-making."
+      },
+      {
+        "t": "Rights",
+        "d": "We recognize the right of every individual to mutual respect, accepting others without prejudice based on any form of difference."
+      },
+      {
+        "t": "Honesty",
+        "d": "We commit to honesty and support it with action that shows respect for what is right and values ethical and moral integrity."
+      },
+      {
+        "t": "Transparency",
+        "d": "We communicate with authenticity, inside and outside the organization."
+      },
+      {
+        "t": "Dignity",
+        "d": "We recognize and honour the fundamental worth and dignity of every individual."
+      },
+      {
+        "t": "Respect",
+        "d": "We build respect, dignity, fairness, care, equality and self-esteem, and we create an environment that honours the diversity of traditions, heritage and experiences."
+      },
+      {
+        "t": "Understanding",
+        "d": "We respect and appreciate life's diverse challenges, creating an inclusive environment for all."
+      },
+      {
+        "t": "Reliability",
+        "d": "We keep our word, so that the people we serve and the people who support us can count on us."
+      }
+    ],
+    "guidedTitle": "All our work is guided by",
+    "guided": [
+      "Innovation",
+      "Health and wellness",
+      "Durability"
+    ],
+    "quote": "We welcome refugees regardless of race, ethnicity, or creed."
+  },
+  "programs": {
+    "title": "Our programs",
+    "lead": "Three programs, each built around a moment in a newcomer's life: arriving, bringing family to safety, and growing older far from home.",
+    "joinTitle": "Want to join a program?",
+    "joinText": "Contact us and our team will explain how the program works, who it is for and how to take part.",
+    "joinCta": "Join a program",
+    "list": {
+      "settlement": {
+        "name": "Settlement services for refugees and newcomers",
+        "short": "First steps in Canada: a place to stay, the basics of daily life, and a guide through a new country.",
+        "lead": "Arriving in a new country means learning everything again: where to sleep, where to shop, how to see a doctor, how to find work. We walk that road with you.",
+        "intro": "Our settlement services begin where every newcomer's needs begin: with the necessities of life. We help newly arrived refugees and asylum seekers find accommodation, food, clean water and clothing, and we give a patient orientation to life in Canada, so that each family can stand on solid ground before taking the next step.",
+        "helpTitle": "How we help",
+        "help": [
+          "Support to find accommodation in the first days and weeks",
+          "Access to food, clean water and clothing, including winter clothing",
+          "Orientation to life in Canada: how services, transport and daily life work",
+          "A listening ear and practical guidance, in a language you understand",
+          "Connections to other organizations and services when you need them"
+        ],
+        "forTitle": "Who it is for",
+        "for": "Newly arrived refugees, asylum seekers and newcomer families, whatever their race, ethnicity or creed."
+      },
+      "sponsorship": {
+        "name": "Private sponsorship of refugees",
+        "short": "Helping families and communities bring refugees to safety through Canada's private sponsorship program.",
+        "lead": "Canada allows groups of citizens and permanent residents to sponsor refugees and help them start a new life. For many families, it is the road back to each other.",
+        "intro": "Through the Private Sponsorship of Refugees program, people in Canada can welcome a refugee or a refugee family and support them during their first year here. Dar Wadai stands beside the families and community members who want to take this step, and beside the newcomers once they arrive.",
+        "helpTitle": "How we help",
+        "help": [
+          "Information about the private sponsorship of refugees and what it involves",
+          "Guidance for families and community members who wish to sponsor",
+          "Welcome and settlement support once the sponsored family arrives",
+          "Ongoing support so that the first year becomes the start of a lasting new life"
+        ],
+        "forTitle": "Who it is for",
+        "for": "Families and community members in Canada who wish to sponsor refugees, and the refugees they welcome.",
+        "note": "Sponsorship rules and intake periods are set by Immigration, Refugees and Citizenship Canada (IRCC) and can change. Contact us for up-to-date guidance."
+      },
+      "seniors": {
+        "name": "Entertainment program for seniors",
+        "short": "Warm gatherings so that elders never face a new country alone.",
+        "lead": "Growing older far from the land of your birth can be lonely. Our seniors' program brings elders together for company, laughter and a sense of belonging.",
+        "intro": "Seniors carry the stories, the languages and the wisdom of our communities. Our entertainment program for seniors gives them a place to meet, to share a meal or a conversation, to enjoy activities together and to feel at home in Canada.",
+        "helpTitle": "What the program offers",
+        "help": [
+          "Regular gatherings where seniors can meet and make friends",
+          "Activities and outings that bring joy and keep body and mind active",
+          "A welcoming space where elders' languages and traditions are honoured",
+          "A bridge to the support and services seniors may need"
+        ],
+        "forTitle": "Who it is for",
+        "for": "Newcomer seniors and elders of our communities, and the families who care for them."
+      }
+    }
+  },
+  "involved": {
+    "title": "Get involved",
+    "lead": "We invite you to join us on this incredible journey of transformation. Every contribution, whether big or small, brings us closer to realizing our vision of a brighter future for all.",
+    "waysTitle": "Ways to stand with us",
+    "ways": {
+      "volunteer": {
+        "t": "Volunteer",
+        "d": "Give a few hours: welcome newcomers, help at a gathering, share a skill or a language."
+      },
+      "member": {
+        "t": "Become a member",
+        "d": "Join Dar Wadai as a member and help shape the organization's work in the community."
+      },
+      "partner": {
+        "t": "Partner with us",
+        "d": "Organizations, faith communities and businesses can join forces with us to reach more families."
+      },
+      "donate": {
+        "t": "Give",
+        "d": "Every gift helps provide the necessities of life to someone starting over."
+      }
+    },
+    "formTitle": "Tell us how you would like to help",
+    "formLead": "Fill in this short form and our team will contact you.",
+    "fName": "Full name",
+    "fEmail": "Email",
+    "fPhone": "Phone",
+    "fInterest": "I would like to",
+    "fMessage": "A few words about you",
+    "interests": [
+      "Volunteer",
+      "Become a member",
+      "Partner with Dar Wadai",
+      "Something else"
+    ]
+  },
+  "donate": {
+    "title": "Donate",
+    "lead": "Your generosity provides shelter, food, clean water, clothing and a dignified welcome to refugees and asylum seekers starting over in Canada.",
+    "soonTitle": "Our online giving is being set up",
+    "soonText": "A secure online donation form is on its way. In the meantime, we would be honoured to receive your support: call or email us and we will guide you.",
+    "whatTitle": "What your gift makes possible",
+    "what": [
+      {
+        "t": "A safe place to stay",
+        "d": "Support for newcomers searching for accommodation."
+      },
+      {
+        "t": "Food and clean water",
+        "d": "Nourishment for individuals and families while they settle."
+      },
+      {
+        "t": "Warm clothing",
+        "d": "Clothes for every season, especially Canada's winter."
+      },
+      {
+        "t": "A guide through a new country",
+        "d": "Orientation and patient, practical help."
+      }
+    ],
+    "memberTitle": "Become a member",
+    "memberText": "Membership is another way to stand with Dar Wadai and to take part in the life of the organization. Contact us to learn more."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "lead": "As you navigate through the gallery, you'll see the smiles of children immersed in learning, the determined faces of individuals acquiring new skills, and the camaraderie of communities united for a common cause. These images aren't just pictures; they're windows into the lives we've touched and the positive ripples we've created.",
+    "albums": {}
+  },
+  "news": {
+    "title": "News",
+    "lead": "Stories, events and announcements from Dar Wadai Organization.",
+    "emptyTitle": "Our latest news is on social media",
+    "emptyText": "We share our news, events and moments of community first on Facebook, Instagram, X and LinkedIn. Follow us there to stay close to our work."
+  },
+  "contact": {
+    "title": "Contact us",
+    "lead": "Questions, a need, an idea or an offer of help: we would be glad to hear from you.",
+    "infoTitle": "Contact information",
+    "formTitle": "Get in touch",
+    "formLead": "Feel free to ask for details: no question is too small.",
+    "fName": "Your name",
+    "fEmail": "Your email",
+    "fPhone": "Phone",
+    "fSubject": "Subject",
+    "fMessage": "Your message",
+    "consent": "We use your details only to answer your message."
+  },
+  "legal": {
+    "privacyTitle": "Privacy",
+    "privacy": [
+      "Dar Wadai Organization respects your privacy. When you send us a message through this website, we receive your name, your contact details and your message by email, and we use them only to answer you.",
+      "We do not sell or share your information. This website does not use advertising trackers.",
+      "To ask about, correct or delete information you have sent us, contact us at the email address below."
+    ],
+    "accessibilityTitle": "Accessibility",
+    "accessibility": [
+      "We want everyone to be able to use this website, in English, French and Arabic, on any device.",
+      "The site is designed to be readable with a screen reader, usable with a keyboard, and to keep text and colours easy to read.",
+      "If something is difficult to use, please tell us and we will fix it."
+    ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or has moved.",
+    "home": "Back to the home page"
+  },
+  "sections": {},
+  "pages": {}
+}

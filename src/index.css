@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+/*
+ * Dar Wadai design system: "Crown of Dawn" (see brand-dna.md).
+ * Taken from the emblem and lightened: its indigo ring, the green hills, the open sky, the parchment of the open
+ * book and the amber prayer beads. Large surfaces are always light (lavender mist, parchment, dawn);
+ * indigo is for text and small buttons, gold for fine rules and ornaments only.
+ */
+@theme {
+  --color-ink: #26236b;
+  --color-ink-2: #3a3690;
+  --color-violet: #4b47b0;
+  --color-lilac: #dcd8f6;
+  --color-lav: #f4f3fd;
+  --color-lav-2: #ebe9fb;
+  --color-parch: #fbf7ef;
+  --color-sand: #f3e6cf;
+  --color-gold: #c99a4a;
+  --color-gold-deep: #84601f;
+  --color-green: #5fb24c;
+  --color-green-deep: #2f7426;
+  --color-green-soft: #e7f5df;
+  --color-bead: #e08a4c;
+  --color-peach: #fdeadb;
+  --color-line: #e4e1f6;
+  --color-muted: #514e86;
+
+  /* Names used by the shared visual editor, mapped onto this palette */
+  --color-mist: #f4f3fd;
+  --color-foam: #ebe9fb;
+  --color-lagoon: #8f8ce0;
+  --color-lagoon-soft: #ebe9fb;
+  --color-lagoon-deep: #4b47b0;
+  --color-lime: #c6e66f;
+  --color-leaf-soft: #e7f5df;
+  --color-leaf-deep: #2f7426;
+  --grad-hills: linear-gradient(135deg, #e3c07c 0%, #c99a4a 55%, #b07f33 100%);
+  --grad-brand: linear-gradient(95deg, #5fb24c 0%, #4b47b0 100%);
+
+  --font-display: "El Messiri", "Vazirmatn", Georgia, serif;
+  --font-body: "Vazirmatn", "Segoe UI", system-ui, sans-serif;
+  --font-light: "Readex Pro", "Vazirmatn", system-ui, sans-serif;
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --grad-gold: linear-gradient(135deg, #e3c07c 0%, #c99a4a 55%, #b07f33 100%);
+  --grad-hope: linear-gradient(95deg, #3f8f30 0%, #4b47b0 100%);
+  --grad-dawn: linear-gradient(180deg, #f4f3fd 0%, #fbf3ec 58%, #f1f8ea 100%);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 7rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { overflow-x: clip; font-family: var(--font-body); color: var(--color-ink); background: #fcfbff; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.012em; line-height: 1.12; text-wrap: balance; }
+  :lang(ar) :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.38; }
+  :lang(ar) h1 { line-height: 1.3 !important; }
+  :lang(ar) body, :lang(ar) { line-height: 2; }
+  p { text-wrap: pretty; }
+  img { display: block; max-width: 100%; height: auto; }
+  :focus-visible { outline: 3px solid var(--color-violet); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: var(--color-lilac); color: var(--color-ink); }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 768px) { .wrap { padding-inline: 2rem; } }
+
+  /* Small gold heading with fine rules (the "court" ornament) */
+  .kicker { display: inline-flex; align-items: center; gap: .7rem; font-size: .78rem; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--color-gold-deep); }
+  .kicker::before { content: ""; width: 2.25rem; height: 1px; background: linear-gradient(90deg, transparent, var(--color-gold)); }
+  .kicker.center::after { content: ""; width: 2.25rem; height: 1px; background: linear-gradient(90deg, var(--color-gold), transparent); }
+  :lang(ar) .kicker { letter-spacing: 0; font-size: .9rem; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; border-radius: 999px; padding: .95rem 1.6rem; font-weight: 700; font-size: .98rem; line-height: 1.2; transition: transform .35s var(--ease-soft), box-shadow .35s var(--ease-soft), background .3s; white-space: nowrap; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-ink { background: var(--color-ink); color: #fff; box-shadow: 0 18px 34px -18px rgb(38 35 107 / .8); }
+  .btn-ink:hover { background: var(--color-ink-2); }
+  .btn-gold { background: var(--grad-gold); color: #2a1d06; box-shadow: 0 16px 30px -16px rgb(176 127 51 / .85), inset 0 1px 0 rgb(255 255 255 / .45); }
+  .btn-ghost { background: #fff; color: var(--color-ink); box-shadow: inset 0 0 0 1.5px var(--color-lilac); }
+  .btn-ghost:hover { box-shadow: inset 0 0 0 1.5px var(--color-violet); }
+
+  .field { margin-top: .45rem; display: block; width: 100%; border-radius: 1rem; background: #fff; padding: .85rem 1rem; font-size: 1rem; box-shadow: inset 0 0 0 1px var(--color-line); transition: box-shadow .2s; }
+  .field:focus { outline: none; box-shadow: inset 0 0 0 2px var(--color-violet), 0 0 0 4px rgb(75 71 176 / .15); }
+
+  /* Cards that rise gently */
+  .lift { transition: transform .55s var(--ease-soft), box-shadow .55s var(--ease-soft); }
+  .lift:hover { transform: translateY(-6px); box-shadow: 0 40px 70px -40px rgb(38 35 107 / .45); }
+
+  .prose-w p + p { margin-top: 1.1rem; }
+  [dir="rtl"] .flip { transform: scaleX(-1); }
+}
+
+/* ---------- Signatures ---------- */
+/* Dawn: lavender sky warming to peach, ending on a breath of green */
+.dawn { position: relative; isolation: isolate; background: var(--grad-dawn); overflow: hidden; }
+.dawn::before { content: ""; position: absolute; z-index: -1; width: 70rem; height: 70rem; border-radius: 50%; inset-inline-end: -22rem; top: -30rem; background: radial-gradient(circle, rgb(253 214 180 / .7), rgb(220 216 246 / 0) 64%); pointer-events: none; }
+.dawn::after { content: ""; position: absolute; z-index: -1; width: 50rem; height: 50rem; border-radius: 50%; inset-inline-start: -24rem; bottom: -30rem; background: radial-gradient(circle, rgb(198 230 160 / .45), rgb(220 216 246 / 0) 65%); pointer-events: none; }
+.court { background: radial-gradient(120% 80% at 50% 0%, #fbf7ef 0%, #f4f3fd 55%, #eff7ea 100%); }
+.parch { background: linear-gradient(180deg, #fbf7ef, #f8f2e6); }
+
+/* The Arabic name as a quiet watermark */
+.watermark { position: absolute; pointer-events: none; user-select: none; font-family: var(--font-display); color: rgb(38 35 107 / .045); line-height: 1; white-space: nowrap; }
+
+/* Arch frame: a Sahelian / courtyard arch with a double ivory-and-gold border */
+.arch { position: relative; overflow: hidden; border-radius: 999px 999px 1.6rem 1.6rem; box-shadow: 0 0 0 7px #fffaf0, 0 0 0 8px #ecd9b3, 0 40px 60px -32px rgb(38 35 107 / .45); }
+.arch img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-soft); }
+.arch:hover img { transform: scale(1.05); }
+.arch-sm { border-radius: 999px 999px 1.1rem 1.1rem; box-shadow: 0 0 0 5px #fffaf0, 0 0 0 6px #ecd9b3, 0 24px 40px -24px rgb(38 35 107 / .4); }
+
+/* The emblem's ring, turning slowly with the name in three languages */
+.ring-spin { animation: spin 60s linear infinite; transform-origin: 50% 50%; }
+@keyframes spin { to { transform: rotate(360deg); } }
+[dir="rtl"] .ring-spin { animation-direction: reverse; }
+
+/* A string of prayer beads as an ornament */
+.beads { display: flex; gap: .45rem; align-items: center; }
+.beads i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--color-bead); opacity: .85; }
+.beads i:nth-child(3n) { opacity: .55; }
+
+/* Gold hairline between items */
+.gold-rule { height: 1px; background: linear-gradient(90deg, transparent, #e2c78f 18%, #e2c78f 82%, transparent); }
+
+/* Scroll progress: indigo to green */
+.progress { position: fixed; inset-inline: 0; top: 0; z-index: 80; height: 3px; transform-origin: 0 50%; transform: scaleX(var(--p, 0)); background: var(--grad-hope); pointer-events: none; }
+[dir="rtl"] .progress { transform-origin: 100% 50%; }
+
+/* Text gradient: green hills into indigo ring */
+.text-hope { background: var(--grad-hope); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.text-gold { background: var(--grad-gold); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* ---------- Motion ---------- */
+.js [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease-soft), transform .9s var(--ease-soft); transition-delay: var(--d, 0ms); }
+.js [data-reveal="zoom"] { transform: scale(.94); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+@keyframes page-in { from { opacity: 0; } }
+.page-in { animation: page-in .5s var(--ease-soft) backwards; }
+@keyframes word-in { from { opacity: 0; transform: translateY(.45em); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.word-in { animation: word-in .8s var(--ease-soft) both; }
+.slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s var(--ease-soft); }
+.slide.on { opacity: 1; }
+.slide.on img { animation: kenburns 9s ease-out both; }
+@keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) {
+  .ring-spin, .slide.on img { animation: none; }
+  .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+}
+
+/* Visual editor (editor address only) */
+.ed-on [data-ed-hover] { outline: 2px dashed #4b47b0; outline-offset: 3px; border-radius: 4px; cursor: text; }
+.ed-on img[data-src] { cursor: pointer; }

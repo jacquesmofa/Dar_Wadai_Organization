@@ -1,0 +1,86 @@
+name: Website robot (translations + photo compression)
+
+# Runs after an edit in the website editor (or any push) that changes the English text,
+# the list of languages, uploaded photos or annual reports. It:
+#   1. translates the changed English sentences into every language (keeps human corrections),
+#   2. shrinks uploaded photos and makes the cover picture of new annual reports,
+#   3. commits the result, which publishes the website again.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/i18n/en.json'
+      - 'src/content/languages.json'
+      - 'public/media/uploads/**'
+      - 'editor/pending-ops.json'
+  schedule:
+    - cron: '23 9 * * *' # every day: finishes anything the free service could not do yet (daily limit)
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: 'Only test the translation service (one sentence into every language, nothing saved)'
+        type: boolean
+        default: false
+      codes:
+        description: 'Language codes to test (comma-separated, optional)'
+        type: string
+        default: ''
+
+concurrency:
+  group: website-robot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Test the translation service
+        if: inputs.sample
+        env:
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
+          GOOGLE_TRANSLATE_KEY: ${{ secrets.GOOGLE_TRANSLATE_KEY }}
+          MYMEMORY_EMAIL: ${{ vars.MYMEMORY_EMAIL }}
+          SAMPLE_CODES: ${{ inputs.codes }}
+        run: node scripts/translate-sync.mjs --sample
+
+      - name: Copy list changes from the visual editor into every language
+        if: ${{ !inputs.sample }}
+        run: node --experimental-strip-types scripts/apply-pending-ops.mjs
+
+      - name: Translate changed English text into every language
+        if: ${{ !inputs.sample }}
+        env:
+          MYMEMORY_EMAIL: ${{ vars.MYMEMORY_EMAIL }}
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
+          GOOGLE_TRANSLATE_KEY: ${{ secrets.GOOGLE_TRANSLATE_KEY }}
+        run: node scripts/translate-sync.mjs
+
+      - name: Shrink uploaded photos
+        if: ${{ !inputs.sample }}
+        run: |
+          npm i --no-save --no-package-lock sharp@0.34
+          node scripts/compress-uploads.mjs
+
+
+
+      - name: Save
+        if: ${{ !inputs.sample }}
+        run: |
+          git config user.name "Jacques Mofa"
+          git config user.email "245858745+jacquesmofa@users.noreply.github.com"
+          git add -A src/content public/media/uploads translations editor/pending-ops.json
+          if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
+          git commit -m "Translations and photos updated"
+          git pull --rebase origin main
+          git push origin HEAD:main

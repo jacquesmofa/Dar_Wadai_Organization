@@ -1,0 +1,87 @@
+{
+ "site": {
+  "name": "Dar Wadai Organization",
+  "short": "DWO",
+  "url": "https://darwadaiorganization.ca",
+  "charity": "",
+  "email": "info@darwadaiorganization.ca",
+  "offices": [
+   {
+    "id": "scarborough",
+    "street": "10 Milner Business Court, Suite 306",
+    "city": "Scarborough",
+    "region": "ON",
+    "postal": "M1B 3C6",
+    "phone": { "display": "647-656-7436", "tel": "+16476567436" },
+    "map": "https://www.google.com/maps/search/?api=1&query=10+Milner+Business+Court+Scarborough+ON+M1B+3C6"
+   }
+  ],
+  "phones": [
+   { "label": "main", "display": "647-656-7436", "tel": "+16476567436" }
+  ],
+  "booking": "",
+  "zeffy": "",
+  "zeffyPage": "",
+  "web3formsKey": "",
+  "officePhoto": "",
+  "socials": [
+   { "name": "Facebook", "url": "https://facebook.com/people/Dar-Wadai-Organization/61552745956770/" },
+   { "name": "Instagram", "url": "https://www.instagram.com/darwadai/" },
+   { "name": "X", "url": "https://twitter.com/DarWadai" },
+   { "name": "LinkedIn", "url": "https://www.linkedin.com/company/dar-wadai-organization/" }
+  ],
+  "slides": [
+   { "id": "family", "image": "/media/photos/px-32458159.webp" },
+   { "id": "embrace", "image": "/media/photos/px-4262424.webp" },
+   { "id": "father", "image": "/media/photos/px-5082634.webp" },
+   { "id": "children", "image": "/media/photos/o-2023-08-gallery-img2.webp" },
+   { "id": "elder", "image": "/media/photos/px-13906963.webp" }
+  ],
+  "hidden": ["/gallery"]
+ },
+ "programs": [
+  {
+   "id": "settlement",
+   "icon": "home",
+   "photos": ["/media/photos/px-14500355.webp", "/media/photos/px-7092593.webp", "/media/photos/px-29396511.webp", "/media/photos/o-2023-08-program-3.webp"]
+  },
+  {
+   "id": "sponsorship",
+   "icon": "users",
+   "photos": ["/media/photos/px-5082634.webp", "/media/photos/px-32458158.webp", "/media/photos/px-4262414.webp", "/media/photos/o-2023-09-refugees-and-newcomers.webp"]
+  },
+  {
+   "id": "seniors",
+   "icon": "heart",
+   "photos": ["/media/photos/px-13906963.webp", "/media/photos/px-16505134.webp", "/media/photos/px-36106923.webp", "/media/photos/px-30208144.webp"]
+  }
+ ],
+ "needs": [
+  { "id": "shelter", "icon": "home", "image": "/media/photos/px-14500355.webp" },
+  { "id": "food", "icon": "bowl", "image": "/media/photos/o-2023-08-program-3.webp" },
+  { "id": "water", "icon": "drop", "image": "/media/photos/o-2023-08-program-1.webp" },
+  { "id": "clothing", "icon": "shirt", "image": "/media/photos/o-2023-09-home-gallery-img3.webp" },
+  { "id": "orientation", "icon": "compass", "image": "/media/photos/px-7092593.webp" }
+ ],
+ "photos": {
+  "welcome": "/media/photos/px-21036083.webp",
+  "welcome2": "/media/photos/px-36009240.webp",
+  "emblem": "/media/photos/px-28646079.webp",
+  "join": ["/media/photos/px-6646884.webp", "/media/photos/px-6646905.webp", "/media/photos/px-4911255.webp"],
+  "dunes": "/media/photos/px-31415631.webp",
+  "about": "/media/photos/px-14500355.webp",
+  "story": "/media/photos/px-32458158.webp",
+  "purpose": "/media/photos/px-39744210.webp",
+  "involved": "/media/photos/px-6646778.webp",
+  "donate": "/media/photos/px-32458159.webp",
+  "contact": "/media/photos/px-31860867.webp",
+  "news": "/media/photos/px-38166105.webp"
+ },
+ "albums": [],
+ "people": { "ed": { "name": "", "photo": "", "linkedin": "" }, "board": [], "team": [], "volunteers": [] },
+ "awards": [],
+ "funders": [],
+ "partners": [],
+ "reports": { "list": [], "stats": { "year": 0, "served": 0, "since2020": 0, "pantry": 0, "languages": 0, "clusters": 0, "rows": [] }, "years": [] },
+ "news": {}
+}

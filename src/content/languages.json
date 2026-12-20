@@ -1,0 +1,7 @@
+{
+  "languages": [
+    { "code": "en", "name": "English", "dir": "ltr", "welcome": "Welcome", "locale": "en-CA" },
+    { "code": "fr", "name": "Français", "dir": "ltr", "welcome": "Bienvenue", "locale": "fr-CA" },
+    { "code": "ar", "name": "العربية", "dir": "rtl", "welcome": "أهلاً وسهلاً", "locale": "ar" }
+  ]
+}

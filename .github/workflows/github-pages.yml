@@ -1,0 +1,64 @@
+name: Publish on GitHub Pages
+
+# Free hosting with no monthly limit that can pause the site.
+#   Now (no public/CNAME file): preview at https://jacquesmofa.github.io/Dar_Wadai_Organization/ , hidden from Google.
+#   When darwadaiorganization.ca points to GitHub: add public/CNAME (one line: darwadaiorganization.ca)
+#   and the same workflow publishes the real site at the domain's root, visible to Google.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ['Website robot (translations + photo compression)']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Build
+        run: |
+          if [ -f public/CNAME ]; then
+            echo "Real domain: $(cat public/CNAME)"
+            export BASE_PATH=/ SITE_URL="https://$(tr -d '[:space:]' < public/CNAME)"
+            npm run build
+            node scripts/pages-redirects.mjs dist ""
+          else
+            echo "Preview under /Dar_Wadai_Organization/"
+            export BASE_PATH=/Dar_Wadai_Organization/ SITE_URL=https://jacquesmofa.github.io/Dar_Wadai_Organization
+            npm run build
+            node scripts/pages-redirects.mjs dist /Dar_Wadai_Organization
+            printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
+            find dist -name '*.html' -exec sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' {} +
+          fi
+          rm -f dist/.htaccess dist/_redirects
+          touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

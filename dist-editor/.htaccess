@@ -1,0 +1,124 @@
+# WORI: server settings (Apache). Every page is a prerendered file: /about -> about.html, /fr/about -> fr/about.html.
+
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+# Slashes are handled below, so a page and a folder can share a name (/giving and /giving/volunteer)
+DirectorySlash Off
+Options -Indexes -MultiViews
+AddType application/manifest+json .webmanifest
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Old addresses (the previous WordPress site and the first redesign) -> new pages
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/happy-canada-day-2026/?$ /$1events/canada26 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/ramadan-2026-iftar/?$ /$1events/iftar26 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/wori-awards-2025/?$ /$1events/awards25 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/2025-senior-entertainment-program/?$ /$1events/seniors25 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/senior-yoga-session/?$ /$1events/yoga [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/refugees-program/?$ /$1events/refugees [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/canada-day-2023/?$ /$1events/canada23 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/canada-day-2022-seniors-entertaining-program-2/?$ /$1events/women22 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/canada-day-2022-seniors-entertaining-program/?$ /$1events/canada22 [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/food-relief/?$ /$1events/food [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/sudan-flood-relief/?$ /$1events/flood [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?about-us/?$ /$1about [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?mission/?$ /$1about/mission [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?vision/?$ /$1about/mission [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?values/?$ /$1about/mission [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?value/?$ /$1about/mission [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?executive-director/?$ /$1about/executive-director [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?board-of-directors/?$ /$1about/board [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?management-and-team/?$ /$1about/team [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?annual-reports/?$ /$1about/annual-reports [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?awards-recognition/?$ /$1about/awards [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?funders/?$ /$1about/funders [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?partners/?$ /$1about/partners [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?donation/?$ /$1donate [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?war-in-sudan/?$ /$1news [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?stop-torturing-refugees-in-egypt/?$ /$1news [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?gallery/?$ /$1events [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/?$ /$1events [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?events-activities/?$ /$1events [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?volunteer-application-form/?$ /$1volunteer [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?crisis-center/?$ /$1help [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?ircc-application-forms-other-useful-resource/?$ /$1services/ircc [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?newcomer-language-mentorship-program/?$ /$1services/mentorship [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?private-sponsorship-program-psrp-for-refugees/?$ /$1services/sponsorship [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?immigrant-settlement-services/?$ /$1services/settlement [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?language-services/?$ /$1services/language [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?youth-program/?$ /$1services/youth [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?employment-support-services/?$ /$1services/employment [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?mental-health-and-wellbeing-awareness/?$ /$1services/wellbeing [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?housing-support-services/?$ /$1services/housing [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?womens-empowerment-programs/?$ /$1services/women [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?seniors-recreational-program/?$ /$1services/seniors [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?food-security/?$ /$1services/food [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?community-engagement/?$ /$1services/community [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?event-celebrations/?$ /$1services/events [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/language-mentorship/?$ /$1services/mentorship [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/private-sponsorship/?$ /$1services/sponsorship [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/language-services/?$ /$1services/language [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/mental-health/?$ /$1services/wellbeing [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/women-empowerment/?$ /$1services/women [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/food-security/?$ /$1services/food [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/community-engagement/?$ /$1services/community [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/settlement-resources/?$ /$1services [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?services/wellbeing-programs/?$ /$1services [R=301,L]
+  RewriteRule ^(((?:fr|ar|fa|he|ur|am|ti|so|sw|om|ha))/)?wadi_gallery/.*$ /$1events [R=301,L]
+
+  # Always use https
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # /about.html -> /about (one clean address per page)
+  RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.html[\s?]
+  RewriteCond %1 !(^|/)index$
+  RewriteRule ^ /%1 [R=301,L]
+
+  # /about/ -> /about (unless it is a real folder with its own index.html, e.g. /admin/)
+  RewriteCond %{REQUEST_FILENAME}/index.html !-f
+  RewriteRule ^(.+)/$ $1 [R=301,L]
+
+  # Pages with their own share preview (about.html, contact.html...: see scripts/social-pages.mjs)
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.*[^/])$ $1.html [L]
+
+  # Real folders with their own index.html get their slash: /admin -> /admin/
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*[^/])$ $1/ [R=301,L]
+
+  # Real files, and folders that have their own index.html (e.g. /admin/), are served as they are
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^ - [L]
+
+  # Every page is a real file (scripts/prerender.mjs); anything else is a 404
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Built files have a fingerprint in their name, so they can be cached for a year
+  <FilesMatch "\.(webp|png|jpe?g|ico|svg|webmanifest)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Pages are always re-checked, so a new deploy shows up immediately
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # The upload tool's bookkeeping file stays private
+  <Files ".ftp-deploy-sync-state.json">
+    Require all denied
+  </Files>
+  # Source maps are for debugging only
+  <FilesMatch "\.map$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
