@@ -1,5 +1,5 @@
 import raw from '../content/site.json';
-import { deepBase } from './base';
+import { deepBase, BASE } from './base';
 
 const data = deepBase(raw);
 
@@ -11,7 +11,7 @@ export const reportList = (): Report[] => [...((reports as { list: Report[] }).l
 /** A year written in the reader's digits, without a thousands separator. */
 export function yearText(y: number, locale: string) { try { return new Intl.NumberFormat(locale, { useGrouping: false }).format(y); } catch { return String(y); } }
 /** Pages hidden with the editor (their address shows "page not found"; they disappear from menus and lists). */
-export const isHidden = (path: string) => ((site as { hidden?: string[] }).hidden ?? []).includes(path);
+export const isHidden = (path: string) => ((site as { hidden?: string[] }).hidden ?? []).some((h) => (BASE && h.startsWith(BASE + '/') ? h.slice(BASE.length) : h) === path);
 export const shownPrograms = () => programs.filter((p) => !isHidden(`/programs/${p.id}`));
 export const newestReport = (): Report | undefined => reportList()[0];
 

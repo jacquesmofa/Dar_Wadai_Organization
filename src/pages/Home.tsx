@@ -32,7 +32,7 @@ export default function Home() {
         <div className="wrap relative grid items-center gap-12 pb-20 pt-10 lg:grid-cols-12 lg:pb-28 lg:pt-20">
           <div className="lg:col-span-7">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/85 px-4 py-2 text-sm font-medium ring-1 ring-line" data-reveal><span className="h-2 w-2 rounded-full bg-green" />{t('home.kicker')}</p>
-            <h1 className="mt-7 text-[3rem] leading-[1.02] sm:text-7xl lg:text-[5.6rem]" data-reveal style={{ ['--d' as string]: '80ms' }}>
+            <h1 className="mt-7 text-[3rem] leading-[1.02] sm:text-7xl lg:text-[4.3rem] xl:text-[5.3rem]" data-reveal style={{ ['--d' as string]: '80ms' }}>
               {t('home.h1a')} <span className="text-hope">{t('home.h1b')}</span>
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl" data-reveal style={{ ['--d' as string]: '160ms' }}>{t('home.lead')}</p>
