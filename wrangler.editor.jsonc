@@ -1,0 +1,15 @@
+// The private editing address of the website (Cloudflare Workers, free plan).
+// Build: npm ci && npm run build:editor   Deploy: npx wrangler deploy -c wrangler.editor.jsonc
+{
+  "name": "wori-editor",
+  "main": "worker/editor.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist-editor",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/edit", "/edit/*"]
+  },
+  "vars": { "REPO": "jacquesmofa/WORI", "BRANCH": "main" },
+  "observability": { "enabled": true }
+}
