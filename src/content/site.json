@@ -27,8 +27,7 @@
   "socials": [
    { "name": "Facebook", "url": "https://facebook.com/people/Dar-Wadai-Organization/61552745956770/" },
    { "name": "Instagram", "url": "https://www.instagram.com/darwadai/" },
-   { "name": "X", "url": "https://twitter.com/DarWadai" },
-   { "name": "LinkedIn", "url": "https://www.linkedin.com/company/dar-wadai-organization/" }
+   { "name": "X", "url": "https://twitter.com/DarWadai" }
   ],
   "slides": [
    { "id": "family", "image": "/media/photos/px-32458159.webp" },

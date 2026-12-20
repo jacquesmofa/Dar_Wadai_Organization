@@ -76,11 +76,27 @@ jobs:
 
       - name: Save
         if: ${{ !inputs.sample }}
+        env:
+          MYMEMORY_EMAIL: ${{ vars.MYMEMORY_EMAIL }}
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
+          GOOGLE_TRANSLATE_KEY: ${{ secrets.GOOGLE_TRANSLATE_KEY }}
         run: |
           git config user.name "Jacques Mofa"
           git config user.email "245858745+jacquesmofa@users.noreply.github.com"
           git add -A src/content public/media/uploads translations editor/pending-ops.json
           if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
           git commit -m "Translations and photos updated"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # If an editor saved at the same moment, start again from their version (up to 5 times).
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            echo "Someone saved at the same moment: doing the work again on top of their change."
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            node --experimental-strip-types scripts/apply-pending-ops.mjs && node scripts/translate-sync.mjs && node scripts/compress-uploads.mjs
+            git add -A src/content public/media/uploads translations editor/pending-ops.json
+            if git diff --cached --quiet; then echo "Nothing left to save."; exit 0; fi
+            git commit -m "Translations and photos updated"
+            sleep $((i * 15))
+          done
+          exit 1

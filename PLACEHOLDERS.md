@@ -12,6 +12,9 @@ Nothing below is shown to visitors as "missing": unknown items are hidden.
   "Our name carries the memory of Dar Wadai…", the program descriptions ("How we help", "Who it is for"), the Get involved
   options (volunteer, membership, partnership) and the Donate page lines. Dar Wadai should read and correct them
   (easy in the visual editor; the French and Arabic follow).
+- **Social media**: the old site linked to LinkedIn (linkedin.com/company/dar-wadai-organization), X (@DarWadai) and
+  Instagram (@darwadai). The LinkedIn page answers "not found", so it is hidden; X and Instagram need a sign-in to check.
+  Confirm which accounts are active (editor: Lists & details → Social links).
 - **Membership**: the old site had a "Become a Member" button; how does membership work (fee, form)?
 
 ## To supply
