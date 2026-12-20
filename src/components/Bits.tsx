@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLang } from '../lib/i18n';
-import { pageFor, titleOf, descOf, site, photos } from '../lib/content';
+import { pageFor, titleOf, descOf, site, photos, isHidden } from '../lib/content';
 import Photo from './Photo';
 import { edit } from '../editor/flag';
 import Icon from './Icon';
@@ -43,7 +43,7 @@ export function HeadSync() {
   const { lang, dir, base, t, info } = useLang();
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    const p = pageFor(base);
+    const p = isHidden(base) ? undefined : pageFor(base); // a hidden page shows "page not found"
     document.documentElement.lang = info.locale;
     document.documentElement.dir = dir;
     document.title = titleOf(t, p).replace(/[\u200b-\u2064]/g, '');

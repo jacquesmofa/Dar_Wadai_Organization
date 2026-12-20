@@ -77,7 +77,7 @@ export function Header() {
         </div>
       </header>
       {/* Phone menu: a sibling of the header (never inside a blurred parent), solid background */}
-      <div id="menu-panel" hidden={!menu} className="dawn fixed inset-x-0 bottom-0 top-[5.25rem] z-40 overflow-y-auto lg:hidden">
+      <div id="menu-panel" hidden={!menu} className="dawn !fixed inset-x-0 bottom-0 top-[5.25rem] z-40 !overflow-y-auto lg:hidden">
         <nav className="wrap py-6">
           <ul className="space-y-1">
             {[{ to: to('/'), label: t('nav.home') }, ...left, ...right].map((l, i) => (
