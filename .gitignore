@@ -4,3 +4,4 @@ dist-ssr/
 out/
 *.log
 .DS_Store
+dist-editor/
