@@ -8,7 +8,7 @@ jobs:
       - uses: actions/checkout@v5
       - run: |
           mkdir -p raw
-          cat list.txt | xargs -P 12 -L 1 sh -c 'curl -fsSL -A "Mozilla/5.0" -o "raw/$0.${1##*.}" "$1" || echo "FAIL $0"'
+          cat list.txt | xargs -P 12 -L 1 sh -c 'curl -fsSL -A "Mozilla/5.0" -o "raw/$0.jpg" "$1" || echo "FAIL $0"'
           ls raw | wc -l; du -sh raw
       - run: |
           git config user.name "Jacques Mofa"; git config user.email "245858745+jacquesmofa@users.noreply.github.com"
