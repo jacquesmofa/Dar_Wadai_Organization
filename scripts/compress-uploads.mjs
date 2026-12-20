@@ -13,7 +13,7 @@ import sharp from 'sharp';
 const dir = resolve(dirname(fileURLToPath(import.meta.url)), '../public/media/uploads');
 const MAX = 2000, LIMIT = 450 * 1024;
 let n = 0;
-for (const name of readdirSync(dir)) {
+for (const name of existsSync(dir) ? readdirSync(dir) : []) {
   const ext = extname(name).toLowerCase();
   if (!['.jpg', '.jpeg', '.png', '.webp'].includes(ext)) continue;
   const file = resolve(dir, name);
@@ -29,7 +29,7 @@ for (const name of readdirSync(dir)) {
 }
 // The site serves .webp uploads in two sizes (name.webp + name-sm.webp, like /media/photos/): make the small one if missing.
 let small = 0;
-for (const name of readdirSync(dir)) {
+for (const name of existsSync(dir) ? readdirSync(dir) : []) {
   if (!name.endsWith('.webp') || name.endsWith('-sm.webp')) continue;
   const sm = resolve(dir, name.replace(/\.webp$/, '-sm.webp'));
   if (existsSync(sm)) continue;
